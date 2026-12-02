@@ -1,8 +1,8 @@
 # AI Citation Index (Australia)
 
-Which websites do AI answer engines cite when Australians ask about answer engine optimisation (AEO), AI SEO and getting cited by ChatGPT? This repository holds the raw data, one CSV per monthly edition, under CC BY 4.0.
+Which websites do AI answer engines cite when Australians ask about answer engine optimisation (AEO), AI SEO and getting cited by ChatGPT? This repository holds the raw data, one CSV per edition, under CC BY 4.0. Editions so far: September and October 2026. There was no November 2026 edition.
 
-Published by [AEO Services](https://aeoservices.com.au), a Brisbane-based answer engine optimisation practice. The write-up, charts and month-on-month analysis live at **[aeoservices.com.au/ai-citation-index-australia/](https://aeoservices.com.au/ai-citation-index-australia/)**.
+Published by [AEO Services](https://aeoservices.com.au), a Brisbane-based answer engine optimisation practice. The write-up, charts and edition-by-edition analysis live at **[aeoservices.com.au/ai-citation-index-australia/](https://aeoservices.com.au/ai-citation-index-australia/)**.
 
 ## Headline numbers
 
@@ -15,7 +15,7 @@ In both editions no domain dominates: the five most-cited domains hold about a t
 
 ## The questions
 
-29 fixed questions in four clusters, asked the same way every month:
+29 fixed questions in four clusters, asked the same way in every edition:
 
 - **hire** (10): someone choosing a provider, e.g. "best AEO agency in Australia", "AEO consultant Brisbane".
 - **problem** (8): someone with the symptom, e.g. why a business is not showing up in ChatGPT answers.
@@ -41,7 +41,7 @@ The full list is in every CSV's `query` column.
 
 - One API call per question per engine, the question sent exactly as written with no system prompt and no follow-ups.
 - API answers are a proxy for the consumer apps, not identical to them. Each edition says which engines were used; second engines are reported separately, never mixed into the headline numbers.
-- Monthly snapshots are noisy: between September and October only 151 of 382 domains were cited again. Read single-month movements with care.
+- Single runs are noisy: between the September and October editions only 151 of 382 domains were cited again. Read movement between editions with care.
 
 ## How to cite
 
